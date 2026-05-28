@@ -1,8 +1,5 @@
 # Dependencies 
 node_modules/ 
 
-# Configuration Files 
-package-lock.json 
-
 # Environment Variables 
 .env 
